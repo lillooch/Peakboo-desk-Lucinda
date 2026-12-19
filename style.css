@@ -1,0 +1,241 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: 0;
+    padding: 6px 20px 6px 170px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5efe6;
+    color: #333;
+}
+
+header {
+    background-color: #605146;
+    color: #f5efe6;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 0 0 0.25rem;
+}
+
+header p {
+    margin: 0;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #605146;
+    color: #f5efe6;
+    border-right: 4px solid #ab8f7c;
+    padding: 24px 14px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+}
+
+aside nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+aside nav a {
+    display: block;
+    margin-top: 6px;
+    color: #f5efe6;
+    text-decoration: none;
+    padding: 6px 8px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+aside nav a:hover,
+aside a.current {
+    background: #f5efe6;
+    color: #605146;
+}
+
+main {
+    position: relative;
+    width: 460px;
+    height: 260px;
+    margin: 170px auto;
+}
+
+section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding-top:24px;
+    background-color: #ab8f7c;
+    background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    border: 7px solid #605146;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+#top-drawer {
+    top: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-top: 30px;
+}
+
+#top-drawer:hover,
+#top-drawer:focus-within {
+    transform: translateY(-200px);
+}
+
+#left-drawer {
+    top: 25px;
+    left: -24px;
+    width: 230px;
+    height: 210px;
+    padding: 10px 24px;
+}
+
+#left-drawer:hover,
+#left-drawer:focus-within {
+    transform: translateX(-180px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 150px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover,
+#bottom-drawer:focus-within {
+    transform: translateY(105px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 230px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+
+#right-drawer:hover,
+#right-drawer:focus-within {
+    transform: translateX(165px);
+}
+
+.notebook {
+    width: 170px;
+    height: 205px;
+    margin: 0 auto;
+    padding: 34px 16px 20px 22px;
+    background-color: #f5efe6;
+    border-left: 6px solid #605146;
+    transform: rotate(-3deg);
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.notebook h2,
+.notebook p {
+    margin-top: 0;
+}
+
+.notebook p:last-child {
+    margin-bottom: 0;
+}
+
+.drawer {
+    position: absolute;
+    z-index: 1;
+    padding: 10px;
+    background-color: #7a8b76;
+    border: 4px solid #605146;
+    box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.55);
+    transition: transform 0.4s ease;
+}
+
+#top-drawer article,
+#left-drawer figure {
+    background: #fffdf7;
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    margin: 0;
+}
+
+#top-drawer h2 {
+    margin-top: 0;
+}
+
+#top-drawer ul { 
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+}
+
+#left-drawer img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+#left-drawer figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #5b524b;
+}
+
+.song {
+    margin: 0.75rem 0 0;
+}
+
+.song a {
+    color: #3d6b52;
+    font-weight: 600;
+}
+
+footer {
+    background-color: #605146;
+    color: #f5efe6;
+    padding: 8px 18px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 1000px) {
+    aside {
+        display: none;
+    }
+
+    body {
+        padding-left: 20px;
+    }
+}
